@@ -1,0 +1,6 @@
+{
+  "name": "New Manish Mobile",
+  "description": "Interactive 3D mobile-friendly smartphone store for New Manish Mobile, Kashipur — featuring 3D product inspection, live catalog, and 1-day WhatsApp ordering.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

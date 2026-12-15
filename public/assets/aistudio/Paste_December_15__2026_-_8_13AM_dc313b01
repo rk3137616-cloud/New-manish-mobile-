@@ -1,0 +1,1777 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="flipkart">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+  <title>New Manish Mobile | Vivo, Samsung, Oppo, Realme — Flipkart-Style Store</title>
+  <meta name="description" content="Buy latest Vivo, Samsung Galaxy, Oppo, Realme, Redmi, Motorola 5G smartphones, boAt & Noise accessories at New Manish Mobile, New Sabji Mandi, Kashipur. 1-Day Home Delivery & WhatsApp Order." />
+  <meta name="theme-color" content="#2874f0" />
+
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='14' fill='%232874f0'/><text x='50' y='68' font-size='48' font-family='Arial' font-weight='900' fill='%23ffffff' text-anchor='middle'>NM</text></svg>" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&family=Noto+Sans+Devanagari:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <style>
+    /* ==========================================
+       FLIPKART LIGHT THEME (DEFAULT) + DARK + MULTI
+    ========================================== */
+    :root, html[data-theme="flipkart"] {
+      --bg: #f1f3f6;
+      --header-bg: #2874f0;
+      --header-text: #ffffff;
+      --surface: #ffffff;
+      --surface-soft: #f8faff;
+      --text: #212121;
+      --muted: #878787;
+      --subtext: #565656;
+      --primary: #2874f0;
+      --secondary: #1a5dc8;
+      --buy-orange: #fb641b;
+      --wa-green: #25D366;
+      --price-green: #388e3c;
+      --gold: #ff9f00;
+      --border: #e0e0e0;
+      --border-blue: rgba(40, 116, 240, 0.28);
+      --shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+      --card-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+      --chip-bg: #e8f1ff;
+      --nav-glass: rgba(255, 255, 255, 0.96);
+      --stage-bg: linear-gradient(155deg, #061d4a 0%, #0c378a 52%, #04122e 100%);
+    }
+
+    html[data-theme="dark"] {
+      --bg: #0b1220;
+      --header-bg: #102a56;
+      --header-text: #ffffff;
+      --surface: #131d33;
+      --surface-soft: #192642;
+      --text: #f1f5ff;
+      --muted: #93a4c4;
+      --subtext: #c5d3ec;
+      --primary: #3b82f6;
+      --secondary: #60a5fa;
+      --buy-orange: #ff6d24;
+      --wa-green: #25D366;
+      --price-green: #4ade80;
+      --gold: #fbbf24;
+      --border: rgba(255, 255, 255, 0.12);
+      --border-blue: rgba(59, 130, 246, 0.45);
+      --shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+      --card-shadow: 0 4px 14px rgba(0, 0, 0, 0.35);
+      --chip-bg: rgba(59, 130, 246, 0.18);
+      --nav-glass: rgba(15, 25, 46, 0.96);
+      --stage-bg: linear-gradient(155deg, #05143a 0%, #0d2f75 52%, #030b1f 100%);
+    }
+
+    html[data-theme="multi"] {
+      --bg: #f3e8ff;
+      --header-bg: linear-gradient(90deg, #7c3aed, #db2777);
+      --header-text: #ffffff;
+      --surface: #ffffff;
+      --surface-soft: #faf5ff;
+      --text: #240c42;
+      --muted: #7e5ca8;
+      --subtext: #4c1d95;
+      --primary: #7c3aed;
+      --secondary: #db2777;
+      --buy-orange: #f97316;
+      --wa-green: #25D366;
+      --price-green: #15803d;
+      --gold: #d97706;
+      --border: rgba(124, 58, 237, 0.2);
+      --border-blue: rgba(124, 58, 237, 0.45);
+      --shadow: 0 4px 16px rgba(124, 58, 237, 0.14);
+      --card-shadow: 0 2px 8px rgba(124, 58, 237, 0.1);
+      --chip-bg: #f3e8ff;
+      --nav-glass: rgba(255, 255, 255, 0.96);
+      --stage-bg: linear-gradient(155deg, #311042 0%, #6d28d9 55%, #1f0733 100%);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Outfit', 'Noto Sans Devanagari', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      overflow-x: hidden;
+      line-height: 1.4;
+      padding-bottom: 118px;
+    }
+    a { color: inherit; text-decoration: none; }
+    button { font-family: inherit; cursor: pointer; }
+    img { max-width: 100%; display: block; }
+    section { scroll-margin-top: 108px; }
+
+    /* HEADER */
+    .fk-header {
+      position: sticky; top: 0; z-index: 160;
+      background: var(--header-bg); color: var(--header-text);
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.18);
+    }
+    .fk-topbar {
+      max-width: 1180px; margin: 0 auto;
+      padding: 8px 12px 6px;
+      display: flex; align-items: center; justify-content: space-between; gap: 8px;
+    }
+    .fk-brand { display: flex; flex-direction: column; min-width: 0; }
+    .fk-brand-row { display: flex; align-items: center; gap: 6px; }
+    .fk-logo {
+      font-size: 17px; font-weight: 900; font-style: italic; letter-spacing: -0.3px;
+      color: #ffffff; line-height: 1.1;
+    }
+    .fk-plus {
+      background: #ffe500; color: #2874f0;
+      font-size: 9px; font-weight: 900; font-style: italic;
+      padding: 1px 5px; border-radius: 2px;
+    }
+    .fk-sub {
+      font-size: 10px; color: #dbeafe; font-weight: 600;
+      display: flex; align-items: center; gap: 4px;
+    }
+    .fk-right-btns { display: flex; align-items: center; gap: 6px; }
+    .fk-theme-btn {
+      background: rgba(255, 255, 255, 0.18); color: #fff;
+      border: 1px solid rgba(255, 255, 255, 0.32);
+      padding: 5px 9px; border-radius: 6px; font-size: 11px; font-weight: 800;
+      display: inline-flex; align-items: center; gap: 5px;
+    }
+    .fk-lang-btn {
+      background: #ffffff; color: #2874f0;
+      border: none; padding: 5px 9px; border-radius: 6px;
+      font-size: 11px; font-weight: 900;
+    }
+
+    /* SEARCH */
+    .fk-search-row {
+      max-width: 1180px; margin: 0 auto;
+      padding: 0 12px 9px;
+      display: flex; align-items: center; gap: 8px;
+    }
+    .fk-search-box { flex: 1; position: relative; display: flex; align-items: center; }
+    .fk-search-box i { position: absolute; left: 11px; color: #2874f0; font-size: 13px; }
+    .fk-search-box input {
+      width: 100%; padding: 8px 12px 8px 32px;
+      border-radius: 6px; border: none; outline: none;
+      font-family: inherit; font-size: 13px; font-weight: 600;
+      color: #212121; background: #ffffff;
+    }
+    .fk-search-box input::placeholder { color: #878787; font-weight: 500; }
+
+    /* CATEGORY CIRCLES */
+    .cat-strip-wrapper {
+      background: var(--surface); border-bottom: 1px solid var(--border);
+      box-shadow: var(--card-shadow);
+    }
+    .cat-strip {
+      max-width: 1180px; margin: 0 auto;
+      padding: 10px 10px 8px;
+      display: flex; gap: 14px; overflow-x: auto; scrollbar-width: none;
+    }
+    .cat-strip::-webkit-scrollbar { display: none; }
+    .cat-circle-item {
+      background: transparent; border: none;
+      display: flex; flex-direction: column; align-items: center; gap: 5px;
+      min-width: 64px; flex-shrink: 0; color: var(--text);
+    }
+    .cat-circle-icon {
+      width: 52px; height: 52px; border-radius: 50%;
+      background: var(--surface-soft); border: 2px solid var(--border);
+      display: grid; place-items: center;
+      font-size: 20px; color: var(--primary);
+    }
+    .cat-circle-item.active .cat-circle-icon {
+      border-color: var(--primary); background: var(--chip-bg);
+    }
+    .cat-circle-item span { font-size: 11px; font-weight: 800; white-space: nowrap; }
+
+    /* MAIN */
+    .main-wrap { max-width: 1180px; margin: 0 auto; padding: 10px 10px 20px; }
+
+    /* HERO BANNER */
+    .hero-banner-card {
+      background: var(--surface); border-radius: 10px;
+      box-shadow: var(--card-shadow); overflow: hidden;
+      margin-bottom: 12px; border: 1px solid var(--border);
+    }
+    .shop-front-banner {
+      position: relative; width: 100%; height: 170px;
+      background: #031338; overflow: hidden;
+    }
+    .shop-front-banner img { width: 100%; height: 100%; object-fit: cover; object-position: center 25%; }
+    .banner-top-pills {
+      position: absolute; top: 8px; left: 8px; right: 8px;
+      display: flex; justify-content: space-between; align-items: center;
+    }
+    .b-pill {
+      background: rgba(0,0,0,0.68); color: #fff;
+      font-size: 10.5px; font-weight: 800; padding: 4px 9px; border-radius: 4px;
+      display: inline-flex; align-items: center; gap: 4px;
+    }
+    .b-photo-btn {
+      background: #fff; color: #2874f0; border: none;
+      font-size: 10.5px; font-weight: 900; padding: 5px 9px; border-radius: 4px;
+    }
+    .banner-bottom-text {
+      position: absolute; bottom: 0; left: 0; right: 0;
+      padding: 18px 12px 9px;
+      background: linear-gradient(180deg, transparent, rgba(2, 8, 24, 0.9));
+      color: #fff; display: flex; justify-content: space-between; align-items: flex-end; gap: 8px;
+    }
+    .banner-bottom-text h2 { font-size: 17px; font-weight: 900; }
+    .banner-bottom-text p { font-size: 11px; color: #dbeafe; font-weight: 600; }
+    .delivery-badge-yellow {
+      background: #ffe500; color: #111; font-size: 10.5px; font-weight: 900;
+      padding: 4px 8px; border-radius: 4px; white-space: nowrap;
+    }
+
+    .hero-grid { display: grid; grid-template-columns: 1fr; gap: 12px; padding: 12px; }
+    .hero-offers { display: flex; flex-direction: column; gap: 8px; }
+    .hero-title-row { display: flex; align-items: center; gap: 7px; flex-wrap: wrap; }
+    .rating-tag {
+      background: #388e3c; color: #fff; font-size: 11px; font-weight: 800;
+      padding: 2px 6px; border-radius: 4px; display: inline-flex; align-items: center; gap: 3px;
+    }
+    .open-tag {
+      font-size: 11px; font-weight: 800; padding: 2px 7px; border-radius: 4px;
+      background: #e8f5e9; color: #2e7d32; border: 1px solid #a5d6a7;
+    }
+    .open-tag.closed { background: #ffebee; color: #c62828; border-color: #ef9a9a; }
+    html[data-theme="dark"] .open-tag { background: rgba(34,197,94,0.18); color: #86efac; border-color: rgba(34,197,94,0.4); }
+    html[data-theme="dark"] .open-tag.closed { background: rgba(239,68,68,0.2); color: #fca5a5; border-color: rgba(239,68,68,0.45); }
+
+    .hero-offers h1 { font-size: 20px; font-weight: 900; color: var(--text); line-height: 1.15; }
+    .hero-desc { font-size: 12.5px; color: var(--subtext); font-weight: 500; }
+    .fk-offer-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+    .fk-offer-chip {
+      background: var(--chip-bg); color: var(--primary);
+      font-size: 11px; font-weight: 800; padding: 4px 8px; border-radius: 4px;
+      display: inline-flex; align-items: center; gap: 4px; border: 1px solid var(--border-blue);
+    }
+    .hero-action-row { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 2px; }
+    .fk-btn-blue {
+      background: #2874f0; color: #fff; border: none;
+      padding: 9px 14px; border-radius: 4px; font-size: 12.5px; font-weight: 800;
+      display: inline-flex; align-items: center; gap: 6px;
+    }
+    .fk-btn-orange {
+      background: #fb641b; color: #fff; border: none;
+      padding: 9px 14px; border-radius: 4px; font-size: 12.5px; font-weight: 800;
+      display: inline-flex; align-items: center; gap: 6px;
+    }
+    .fk-btn-green {
+      background: #25D366; color: #042412; border: none;
+      padding: 9px 14px; border-radius: 4px; font-size: 12.5px; font-weight: 900;
+      display: inline-flex; align-items: center; gap: 6px;
+    }
+    .fk-btn-outline {
+      background: var(--surface); color: var(--primary);
+      border: 1px solid var(--border-blue);
+      padding: 9px 12px; border-radius: 4px; font-size: 12.5px; font-weight: 800;
+      display: inline-flex; align-items: center; gap: 6px;
+    }
+
+    /* 3D STAGE */
+    .stage-box {
+      background: var(--stage-bg); border-radius: 10px; padding: 8px;
+      display: flex; flex-direction: column; gap: 7px; border: 1px solid rgba(255,255,255,0.15);
+    }
+    .stage-viewport {
+      position: relative; width: 100%; height: 225px; perspective: 850px;
+      display: flex; align-items: center; justify-content: center;
+      touch-action: none; user-select: none; overflow: hidden; border-radius: 8px;
+    }
+    .stage-floor-ring {
+      position: absolute; width: 190px; height: 190px; border-radius: 50%;
+      border: 2px solid rgba(0, 210, 255, 0.55);
+      box-shadow: 0 0 22px rgba(0, 210, 255, 0.4), inset 0 0 16px rgba(0, 210, 255, 0.22);
+      transform: rotateX(74deg) translateY(36px); pointer-events: none;
+    }
+    .phone3d {
+      position: relative; width: 112px; height: 208px;
+      transform-style: preserve-3d; transform: rotateX(6deg) rotateY(24deg);
+      transition: transform 0.08s linear; will-change: transform;
+    }
+    .phone3d-face {
+      position: absolute; inset: 0; border-radius: 18px;
+      backface-visibility: hidden; -webkit-backface-visibility: hidden;
+      box-shadow: 0 12px 26px rgba(0,0,0,0.65), 0 0 0 2px #38bdf8; overflow: hidden;
+    }
+    .phone3d-front {
+      background: linear-gradient(160deg, #003d99, #00b4ff);
+      padding: 6px; display: flex; flex-direction: column; justify-content: space-between;
+      color: #fff; text-align: center;
+    }
+    .p-notch { width: 38px; height: 8px; border-radius: 99px; background: #020712; margin: 2px auto 0; }
+    .p-brand { font-size: 18px; font-weight: 900; letter-spacing: 0.6px; margin-top: 4px; }
+    .p-store { font-size: 8.5px; font-weight: 800; background: rgba(255,255,255,0.22); border-radius: 99px; padding: 2px 5px; }
+    .p-rating-box { background: rgba(0,0,0,0.36); border: 1px solid rgba(255,255,255,0.32); border-radius: 10px; padding: 6px 4px; }
+    .p-rating-box b { display: block; color: #ffd700; font-size: 12.5px; }
+    .p-rating-box span { font-size: 8.5px; color: #e0f2fe; font-weight: 700; }
+    .p-wa-pill { background: #25D366; color: #042412; font-weight: 900; font-size: 8.5px; padding: 5px; border-radius: 99px; }
+    .phone3d-back {
+      transform: rotateY(180deg); background: linear-gradient(150deg, #0c1b38, #1b3a75); padding: 10px;
+    }
+    .p-cam-box {
+      width: 42px; height: 54px; border-radius: 10px;
+      background: rgba(0,0,0,0.52); border: 1px solid rgba(255,255,255,0.25);
+      display: grid; grid-template-columns: 1fr 1fr; gap: 4px; padding: 5px;
+    }
+    .p-lens { width: 12px; height: 12px; border-radius: 50%; background: #02060f; border: 1.5px solid #60a5fa; }
+
+    .stage-controls-top { display: flex; justify-content: space-between; align-items: center; gap: 6px; }
+    .s-btn {
+      background: rgba(0,0,0,0.55); color: #fff; border: 1px solid rgba(255,255,255,0.28);
+      padding: 4px 9px; border-radius: 99px; font-size: 10.5px; font-weight: 800;
+      display: inline-flex; align-items: center; gap: 4px;
+    }
+    .s-hint { font-size: 10px; color: #bae6fd; font-weight: 700; }
+    .brand-tabs { display: grid; grid-template-columns: repeat(4, 1fr); gap: 5px; }
+    .brand-tab {
+      background: rgba(255,255,255,0.12); color: #fff;
+      border: 1px solid rgba(255,255,255,0.22);
+      padding: 5px 2px; border-radius: 6px; font-size: 11px; font-weight: 800;
+    }
+    .brand-tab.active { background: #ffffff; color: #0b1f4b; border-color: #fff; }
+
+    /* PRODUCT CATALOG */
+    .fk-section-card {
+      background: var(--surface); border-radius: 10px;
+      box-shadow: var(--card-shadow); margin-bottom: 12px;
+      overflow: hidden; border: 1px solid var(--border);
+    }
+    .fk-sec-head {
+      padding: 11px 14px; display: flex; align-items: center; justify-content: space-between; gap: 8px;
+      border-bottom: 1px solid var(--border); flex-wrap: wrap;
+    }
+    .fk-sec-head h3 { font-size: 16px; font-weight: 900; color: var(--text); display: flex; align-items: center; gap: 7px; }
+    .fk-sec-head h3 i { color: var(--primary); }
+    .fk-sec-sub { font-size: 11.5px; color: var(--muted); font-weight: 700; }
+
+    .fk-filter-bar {
+      padding: 8px 12px; display: flex; gap: 7px; overflow-x: auto;
+      scrollbar-width: none; border-bottom: 1px solid var(--border); background: var(--surface-soft);
+    }
+    .fk-filter-bar::-webkit-scrollbar { display: none; }
+    .fk-chip {
+      background: var(--surface); color: var(--subtext);
+      border: 1px solid var(--border);
+      padding: 5px 12px; border-radius: 99px;
+      font-size: 12px; font-weight: 800; white-space: nowrap; flex-shrink: 0;
+    }
+    .fk-chip.active { background: var(--primary); color: #fff; border-color: var(--primary); }
+
+    .fk-product-grid {
+      padding: 10px; display: grid; grid-template-columns: repeat(2, 1fr); gap: 9px;
+    }
+
+    .fk-card {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 8px;
+      overflow: hidden; display: flex; flex-direction: column; position: relative;
+      transition: transform 0.16s ease, box-shadow 0.16s ease;
+    }
+    .fk-card:active { transform: scale(0.985); }
+
+    .fk-img-box {
+      position: relative; width: 100%; height: 155px;
+      background: #ffffff; display: grid; place-items: center; padding: 6px;
+      border-bottom: 1px solid #f0f0f0;
+    }
+    .fk-img-box img { max-width: 100%; max-height: 100%; object-fit: contain; }
+    .fk-wish {
+      position: absolute; top: 6px; right: 6px;
+      width: 26px; height: 26px; border-radius: 50%;
+      background: rgba(255,255,255,0.92); border: 1px solid #e2e8f0;
+      color: #94a3b8; display: grid; place-items: center; font-size: 12px; z-index: 2;
+    }
+    .fk-assured {
+      position: absolute; top: 6px; left: 6px;
+      background: #2874f0; color: #fff; font-size: 8.5px; font-weight: 900;
+      padding: 2px 6px; border-radius: 3px; letter-spacing: 0.3px;
+    }
+
+    .fk-card-body { padding: 8px 9px 10px; display: flex; flex-direction: column; gap: 4px; flex: 1; }
+    .fk-brand-line { font-size: 10px; font-weight: 800; color: var(--primary); text-transform: uppercase; }
+    .fk-title {
+      font-size: 13px; font-weight: 700; color: var(--text); line-height: 1.25;
+      display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+    }
+    .fk-rating-row { display: flex; align-items: center; gap: 5px; margin-top: 1px; }
+    .fk-star-pill {
+      background: #388e3c; color: #fff; font-size: 10px; font-weight: 800;
+      padding: 1px 5px; border-radius: 3px; display: inline-flex; align-items: center; gap: 2px;
+    }
+    .fk-review-count { font-size: 10.5px; color: var(--muted); font-weight: 600; }
+
+    .fk-spec-bullets { display: flex; flex-direction: column; gap: 2px; font-size: 10.5px; color: var(--subtext); font-weight: 600; margin-top: 2px; }
+    .fk-spec-bullets span::before { content: "• "; color: var(--primary); font-weight: 900; }
+
+    .fk-price-block { margin-top: auto; padding-top: 6px; display: flex; align-items: baseline; gap: 5px; flex-wrap: wrap; }
+    .fk-price { font-size: 16px; font-weight: 900; color: var(--text); }
+    .fk-mrp { font-size: 11px; color: var(--muted); text-decoration: line-through; font-weight: 600; }
+    .fk-discount { font-size: 11px; color: var(--price-green); font-weight: 900; }
+    .fk-offer-text { font-size: 10.5px; color: var(--price-green); font-weight: 800; display: flex; align-items: center; gap: 4px; }
+
+    .fk-card-btn-row { display: grid; grid-template-columns: 1fr 1fr; gap: 5px; margin-top: 6px; }
+    .fk-btn-details {
+      background: var(--chip-bg); color: var(--primary); border: 1px solid var(--border-blue);
+      padding: 7px 4px; border-radius: 5px; font-size: 10.5px; font-weight: 800; text-align: center;
+    }
+    .fk-btn-wa {
+      background: #25D366; color: #042412; border: none;
+      padding: 7px 4px; border-radius: 5px; font-size: 10.5px; font-weight: 900;
+      display: inline-flex; align-items: center; justify-content: center; gap: 3px;
+    }
+
+    /* MODALS */
+    .modal-bg {
+      position: fixed; inset: 0; z-index: 350; background: rgba(2, 8, 23, 0.78);
+      backdrop-filter: blur(6px); display: none; align-items: flex-end; justify-content: center; padding: 0;
+    }
+    .modal-bg.open { display: flex; }
+    @media (min-width: 640px) { .modal-bg { align-items: center; padding: 16px; } }
+
+    .fk-modal {
+      width: 100%; max-width: 560px; max-height: 92vh;
+      background: var(--surface); color: var(--text);
+      border-radius: 18px 18px 0 0; overflow-y: auto;
+      box-shadow: 0 -8px 34px rgba(0,0,0,0.45); border: 1px solid var(--border);
+      animation: slideUp 0.2s ease;
+    }
+    @media (min-width: 640px) { .fk-modal { border-radius: 14px; } }
+    @keyframes slideUp { from { transform: translateY(28px); opacity: 0.6; } to { transform: translateY(0); opacity: 1; } }
+
+    .fk-modal-top {
+      position: sticky; top: 0; z-index: 5; background: #2874f0; color: #fff;
+      padding: 10px 14px; display: flex; align-items: center; justify-content: space-between;
+    }
+    .fk-modal-top h3 { font-size: 14px; font-weight: 900; }
+    .fk-close-x {
+      width: 30px; height: 30px; border-radius: 50%; background: rgba(0,0,0,0.28);
+      color: #fff; border: none; font-size: 15px; font-weight: 900; display: grid; place-items: center;
+    }
+    .fk-modal-img-area {
+      background: #ffffff; height: 215px; display: grid; place-items: center;
+      padding: 12px; position: relative; border-bottom: 1px solid #ececec;
+    }
+    .fk-modal-img-area img { max-width: 100%; max-height: 100%; object-fit: contain; }
+    .fk-modal-content { padding: 14px; display: flex; flex-direction: column; gap: 10px; }
+    .fk-modal-cat { font-size: 11px; font-weight: 900; color: var(--primary); text-transform: uppercase; }
+    .fk-modal-title { font-size: 18px; font-weight: 900; line-height: 1.2; }
+    .fk-modal-price-row { display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; }
+    .fk-modal-price { font-size: 23px; font-weight: 900; color: var(--text); }
+    .fk-modal-mrp { font-size: 14px; color: var(--muted); text-decoration: line-through; }
+    .fk-modal-disc { font-size: 13px; font-weight: 900; color: var(--price-green); }
+
+    .fk-deliver-box {
+      background: #f1f8e9; border: 1px solid #c5e1a5; color: #2e7d32;
+      border-radius: 8px; padding: 9px 11px; font-size: 12.5px; font-weight: 800;
+      display: flex; align-items: center; gap: 8px;
+    }
+    html[data-theme="dark"] .fk-deliver-box { background: rgba(34,197,94,0.14); border-color: rgba(34,197,94,0.4); color: #86efac; }
+
+    .fk-spec-table { width: 100%; border-collapse: collapse; font-size: 12.5px; border: 1px solid var(--border); border-radius: 8px; overflow: hidden; }
+    .fk-spec-table td { padding: 7px 9px; border-bottom: 1px solid var(--border); vertical-align: top; }
+    .fk-spec-table tr:last-child td { border-bottom: none; }
+    .fk-spec-table td:first-child { width: 36%; color: var(--muted); font-weight: 700; background: var(--surface-soft); }
+    .fk-spec-table td:last-child { font-weight: 700; color: var(--text); }
+
+    /* ORDER FORM */
+    .order-prod-strip { background: var(--surface-soft); border: 1px solid var(--border); border-radius: 10px; padding: 10px; display: flex; gap: 10px; align-items: center; }
+    .order-prod-strip img { width: 56px; height: 56px; object-fit: contain; background: #fff; border-radius: 6px; padding: 4px; }
+    .qty-bar { display: flex; align-items: center; justify-content: space-between; background: var(--surface-soft); border: 1px solid var(--border); border-radius: 8px; padding: 8px 11px; }
+    .qty-btn { width: 30px; height: 30px; border-radius: 6px; border: 1px solid var(--border-blue); background: var(--surface); color: var(--primary); font-size: 16px; font-weight: 900; }
+    .form-field { display: flex; flex-direction: column; gap: 4px; }
+    .form-field label { font-size: 11.5px; font-weight: 800; color: var(--subtext); }
+    .form-field input, .form-field select { width: 100%; padding: 10px; border-radius: 7px; border: 1.5px solid var(--border); background: var(--surface); color: var(--text); font-family: inherit; font-size: 13px; font-weight: 700; outline: none; }
+
+    /* INFO & MAP */
+    .info-two-col { padding: 12px; display: grid; grid-template-columns: 1fr; gap: 12px; }
+    .hours-table { list-style: none; font-size: 12.5px; font-weight: 700; }
+    .hours-table li { display: flex; justify-content: space-between; padding: 6px 0; border-bottom: 1px dashed var(--border); }
+    .hours-table li:last-child { border-bottom: none; }
+    .map-frame { width: 100%; height: 175px; border: 1px solid var(--border); border-radius: 8px; overflow: hidden; margin-top: 8px; }
+    .map-frame iframe { width: 100%; height: 100%; border: 0; }
+
+    .fk-footer { text-align: center; padding: 16px 12px 26px; color: var(--muted); font-size: 12px; font-weight: 600; border-top: 1px solid var(--border); background: var(--surface); }
+
+    .fab-bag {
+      position: fixed; right: 12px; bottom: 74px; z-index: 210;
+      background: #2874f0; color: #fff; border: none;
+      padding: 9px 14px; border-radius: 99px; font-size: 12px; font-weight: 900;
+      box-shadow: 0 6px 20px rgba(40,116,240,0.48);
+      display: none; align-items: center; gap: 6px;
+    }
+    .fab-bag.show { display: inline-flex; }
+    .bag-count { background: #ffe500; color: #111; font-size: 11px; font-weight: 900; padding: 1px 6px; border-radius: 99px; }
+
+    .mobile-bottom-bar {
+      position: fixed; bottom: 0; left: 0; right: 0; z-index: 230;
+      background: var(--nav-glass); backdrop-filter: blur(14px);
+      border-top: 1px solid var(--border); display: grid; grid-template-columns: repeat(4, 1fr);
+      padding: 6px 6px 8px; box-shadow: 0 -4px 16px rgba(0, 0, 0, 0.12);
+    }
+    .m-tab { background: transparent; border: none; color: var(--text); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; font-size: 10.5px; font-weight: 800; padding: 4px 2px; }
+    .m-tab i { font-size: 16px; color: var(--primary); }
+    .m-tab.call i { color: #16a34a; }
+    .m-tab.wa i { color: #25D366; }
+
+    .toast { position: fixed; bottom: 130px; left: 50%; transform: translateX(-50%); background: #212121; color: #fff; padding: 8px 14px; border-radius: 99px; font-size: 12px; font-weight: 800; z-index: 400; opacity: 0; pointer-events: none; transition: opacity 0.25s ease; white-space: nowrap; }
+    .toast.show { opacity: 1; }
+
+    @media (min-width: 768px) {
+      body { padding-bottom: 20px; }
+      .mobile-bottom-bar { display: none; }
+      .fab-bag { bottom: 20px; }
+      .fk-product-grid { grid-template-columns: repeat(4, 1fr); }
+      .hero-grid { grid-template-columns: 1.15fr 0.85fr; align-items: center; }
+      .info-two-col { grid-template-columns: 1fr 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- TOP FLIPKART HEADER -->
+  <header class="fk-header">
+    <div class="fk-topbar">
+      <div class="fk-brand">
+        <div class="fk-brand-row">
+          <span class="fk-logo">New Manish Mobile</span>
+          <span class="fk-plus">★ 4.5/5</span>
+        </div>
+        <div class="fk-sub">
+          <i class="fa-solid fa-location-dot" style="color:#ffe500;"></i>
+          New Sabji Mandi, Kashipur • 1-Day Delivery
+        </div>
+      </div>
+      <div class="fk-right-btns">
+        <button type="button" class="fk-lang-btn" id="langBtn" onclick="toggleLanguage()">हिंदी</button>
+        <button type="button" class="fk-theme-btn" onclick="cycleTheme()">
+          <i class="fa-solid fa-palette"></i> <span id="themeName">Light</span>
+        </button>
+      </div>
+    </div>
+
+    <div class="fk-search-row">
+      <div class="fk-search-box">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <input type="text" id="searchInput" oninput="handleSearch(this.value)" placeholder="Search Vivo, Samsung, Oppo, Realme, Redmi, boAt, Noise..." />
+      </div>
+    </div>
+  </header>
+
+  <!-- CATEGORY CIRCLES -->
+  <div class="cat-strip-wrapper">
+    <div class="cat-strip">
+      <button type="button" class="cat-circle-item active" onclick="setCategory('all', this)">
+        <div class="cat-circle-icon"><i class="fa-solid fa-mobile-screen-button"></i></div>
+        <span>All Products</span>
+      </button>
+      <button type="button" class="cat-circle-item" onclick="setCategory('vivo', this)">
+        <div class="cat-circle-icon" style="color:#0088ff; font-weight:900; font-size:13px;">vivo</div>
+        <span>Vivo</span>
+      </button>
+      <button type="button" class="cat-circle-item" onclick="setCategory('samsung', this)">
+        <div class="cat-circle-icon" style="color:#1d4ed8; font-weight:900; font-size:10.5px;">SAMSUNG</div>
+        <span>Samsung</span>
+      </button>
+      <button type="button" class="cat-circle-item" onclick="setCategory('oppo', this)">
+        <div class="cat-circle-icon" style="color:#0f9d58; font-weight:900; font-size:13px;">oppo</div>
+        <span>Oppo</span>
+      </button>
+      <button type="button" class="cat-circle-item" onclick="setCategory('realme', this)">
+        <div class="cat-circle-icon" style="color:#f59e0b; font-weight:900; font-size:11px;">realme</div>
+        <span>Realme</span>
+      </button>
+      <button type="button" class="cat-circle-item" onclick="setCategory('redmi', this)">
+        <div class="cat-circle-icon" style="color:#ef4444; font-weight:900; font-size:11px;">Redmi</div>
+        <span>Redmi</span>
+      </button>
+      <button type="button" class="cat-circle-item" onclick="setCategory('motorola', this)">
+        <div class="cat-circle-icon" style="color:#0ea5e9; font-weight:900; font-size:10.5px;">MOTO</div>
+        <span>Motorola</span>
+      </button>
+      <button type="button" class="cat-circle-item" onclick="setCategory('accessories', this)">
+        <div class="cat-circle-icon"><i class="fa-solid fa-headphones-simple"></i></div>
+        <span>Accessories</span>
+      </button>
+      <button type="button" class="cat-circle-item" onclick="setCategory('services', this)">
+        <div class="cat-circle-icon"><i class="fa-solid fa-screwdriver-wrench"></i></div>
+        <span>Repair</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- MAIN CONTENT -->
+  <main class="main-wrap">
+
+    <!-- HERO BANNER + 3D SHOWCASE -->
+    <div class="hero-banner-card">
+      <div class="shop-front-banner">
+        <img id="shopBannerImg" src="shop-front.jpg" alt="New Manish Mobile Shop Front" onerror="handleShopImgError(this)" />
+        <div class="banner-top-pills">
+          <span class="b-pill"><i class="fa-solid fa-bolt" style="color:#ffe500;"></i> Kashipur's Trusted Store</span>
+          <button type="button" class="b-photo-btn" onclick="triggerPhotoUpload()">
+            <i class="fa-solid fa-camera"></i> Set Shop Photo
+          </button>
+          <input type="file" id="photoInput" accept="image/*" style="display:none" onchange="handlePhotoUpload(event)" />
+        </div>
+        <div class="banner-bottom-text">
+          <div>
+            <h2>vivo | SAMSUNG | oppo | realme | Redmi</h2>
+            <p>New Manish Mobile • New Sabji Mandi, Kashipur</p>
+          </div>
+          <span class="delivery-badge-yellow">1-Day Delivery</span>
+        </div>
+      </div>
+
+      <div class="hero-grid">
+        <div class="hero-offers">
+          <div class="hero-title-row">
+            <span class="rating-tag"><i class="fa-solid fa-star"></i> 4.5 / 5</span>
+            <span class="open-tag" id="liveStatusTag">Checking...</span>
+            <span class="fk-offer-chip"><i class="fa-solid fa-phone"></i> +91 86810 92228</span>
+          </div>
+          <h1 id="heroTitle">Biggest Mobile & Accessories Deals!</h1>
+          <p class="hero-desc" id="heroDesc">
+            Latest 5G smartphones from Vivo, Samsung, Oppo, Realme, Redmi, Motorola + original boAt & Noise accessories with 1-Day Home Delivery.
+          </p>
+          <div class="fk-offer-chips">
+            <span class="fk-offer-chip"><i class="fa-solid fa-truck-fast"></i> 1-Day Delivery</span>
+            <span class="fk-offer-chip"><i class="fa-solid fa-indian-rupee-sign"></i> No Cost EMI</span>
+            <span class="fk-offer-chip"><i class="fa-solid fa-rotate"></i> Exchange Offer</span>
+            <span class="fk-offer-chip"><i class="fa-solid fa-shield-halved"></i> 100% Genuine</span>
+          </div>
+          <div class="hero-action-row">
+            <a href="tel:+918681092228" class="fk-btn-blue"><i class="fa-solid fa-phone"></i> Call Store</a>
+            <a href="https://wa.me/918681092228?text=Hello%20New%20Manish%20Mobile,%20I%20want%20best%20offer%20on%20mobile." target="_blank" rel="noopener" class="fk-btn-green"><i class="fa-brands fa-whatsapp"></i> WhatsApp Store</a>
+            <a href="#products-section" class="fk-btn-outline"><i class="fa-solid fa-bag-shopping"></i> Shop Now</a>
+          </div>
+        </div>
+
+        <!-- 3D PHONE -->
+        <div class="stage-box">
+          <div class="stage-viewport" id="stageViewport">
+            <div class="stage-floor-ring" id="floorRing"></div>
+            <div class="phone3d" id="phone3d">
+              <div class="phone3d-face phone3d-front" id="phoneFront">
+                <div class="p-notch"></div>
+                <div class="p-brand" id="p3dBrand">vivo</div>
+                <div class="p-store" id="p3dTitle">New Manish Mobile</div>
+                <div class="p-rating-box">
+                  <b>★ 4.5 / 5</b>
+                  <span id="p3dSub">V70 5G & Camera Range</span>
+                </div>
+                <div class="p-wa-pill">WHATSAPP ORDER</div>
+              </div>
+              <div class="phone3d-face phone3d-back">
+                <div class="p-cam-box">
+                  <div class="p-lens"></div><div class="p-lens"></div>
+                  <div class="p-lens"></div><div class="p-lens"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="stage-controls-top">
+            <button type="button" class="s-btn" onclick="toggleAutoSpin()"><i class="fa-solid fa-rotate"></i> <span id="autoSpinLabel">Auto: ON</span></button>
+            <span class="s-hint">↔ Drag to Rotate 360°</span>
+            <button type="button" class="s-btn" onclick="flip3DPhone()"><i class="fa-solid fa-arrows-rotate"></i> Flip 3D</button>
+          </div>
+          <div class="brand-tabs">
+            <button type="button" class="brand-tab active" onclick="set3DBrand(0, this)">Vivo</button>
+            <button type="button" class="brand-tab" onclick="switchToBrandCategory('samsung', 1, this)">Samsung</button>
+            <button type="button" class="brand-tab" onclick="switchToBrandCategory('oppo', 2, this)">Oppo</button>
+            <button type="button" class="brand-tab" onclick="switchToBrandCategory('realme', 3, this)">Realme</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- PRODUCT CATALOG SECTION -->
+    <section class="fk-section-card" id="products-section">
+      <div class="fk-sec-head">
+        <h3><i class="fa-solid fa-mobile-screen"></i> <span id="catalogHeading">Best Selling Mobiles & Accessories</span></h3>
+        <span class="fk-sec-sub" id="productCountLabel">Loading...</span>
+      </div>
+      <div class="fk-filter-bar">
+        <button type="button" class="fk-chip active" onclick="setCategory('all', this)">All Products</button>
+        <button type="button" class="fk-chip" onclick="setCategory('vivo', this)">Vivo</button>
+        <button type="button" class="fk-chip" onclick="setCategory('samsung', this)">Samsung Galaxy</button>
+        <button type="button" class="fk-chip" onclick="setCategory('oppo', this)">Oppo</button>
+        <button type="button" class="fk-chip" onclick="setCategory('realme', this)">Realme</button>
+        <button type="button" class="fk-chip" onclick="setCategory('redmi', this)">Redmi</button>
+        <button type="button" class="fk-chip" onclick="setCategory('motorola', this)">Motorola</button>
+        <button type="button" class="fk-chip" onclick="setCategory('accessories', this)">Accessories</button>
+        <button type="button" class="fk-chip" onclick="setCategory('services', this)">Repair Service</button>
+      </div>
+      <div class="fk-product-grid" id="productGrid"></div>
+    </section>
+
+    <!-- STORE INFO & MAP -->
+    <section class="fk-section-card" id="location-section">
+      <div class="fk-sec-head">
+        <h3><i class="fa-solid fa-shop"></i> <span>Store Hours & Google Location</span></h3>
+        <span class="fk-sec-sub">Kashipur (244713)</span>
+      </div>
+      <div class="info-two-col">
+        <div>
+          <ul class="hours-table">
+            <li><span>Monday - Tuesday</span> <span style="color:#388e3c; font-weight:900;">09:00 AM – 10:00 PM</span></li>
+            <li><span>Wednesday</span> <span style="color:#d32f2f; font-weight:900;">Closed</span></li>
+            <li><span>Thursday - Sunday</span> <span style="color:#388e3c; font-weight:900;">09:00 AM – 10:00 PM</span></li>
+            <li><span>Delivery Time</span> <span style="color:var(--primary); font-weight:900;">1-Day Express Delivery</span></li>
+            <li><span>Phone / WhatsApp</span> <a href="tel:+918681092228" style="color:var(--primary); font-weight:900;">+91 86810 92228</a></li>
+          </ul>
+        </div>
+        <div>
+          <div style="font-size:13px; font-weight:800; color:var(--text);">
+            <i class="fa-solid fa-location-dot" style="color:#e53935;"></i>
+            New Sabji Mandi, Kashipur, Uttarakhand - 244713
+          </div>
+          <div class="map-frame">
+            <iframe title="New Manish Mobile Kashipur Map" loading="lazy" src="https://www.google.com/maps?q=New+Sabji+Mandi,+Kashipur,+Uttarakhand+244713&output=embed"></iframe>
+          </div>
+          <a href="https://www.google.com/maps/search/?api=1&query=New+Sabji+Mandi,+Kashipur,+Uttarakhand+244713" target="_blank" rel="noopener" class="fk-btn-blue" style="margin-top:8px; width:100%; justify-content:center;">
+            <i class="fa-solid fa-diamond-turn-right"></i> Get Google Map Directions
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="fk-footer">
+    <p><strong>New Manish Mobile</strong> • New Sabji Mandi, Kashipur, Uttarakhand 244713 • 4.5★ Rated</p>
+    <p style="margin-top:4px;">Vivo | Samsung | Oppo | Realme | Redmi | Motorola + Accessories • 1-Day Delivery</p>
+  </footer>
+
+  <!-- PRODUCT DETAIL MODAL -->
+  <div class="modal-bg" id="detailModal" onclick="closeModalBg('detailModal', event)">
+    <div class="fk-modal" onclick="event.stopPropagation()">
+      <div class="fk-modal-top">
+        <h3 id="mHeaderBrand">Product Details</h3>
+        <button type="button" class="fk-close-x" onclick="closeModal('detailModal')">✕</button>
+      </div>
+      <div class="fk-modal-img-area">
+        <img id="mImg" src="" alt="Product" />
+      </div>
+      <div class="fk-modal-content">
+        <span class="fk-modal-cat" id="mBrand"></span>
+        <h2 class="fk-modal-title" id="mName"></h2>
+        <div class="fk-modal-price-row">
+          <span class="fk-modal-price" id="mPrice"></span>
+          <span class="fk-modal-mrp" id="mMrp"></span>
+          <span class="fk-modal-disc" id="mDisc"></span>
+        </div>
+        <div class="fk-deliver-box">
+          <i class="fa-solid fa-truck-fast"></i>
+          <span id="mDeliveryText">1-Day Delivery in Kashipur</span>
+        </div>
+        <div style="font-size:13px; font-weight:700; color:var(--subtext);" id="mDesc"></div>
+        <div style="font-size:13px; font-weight:900; margin-top:2px;">Full Specifications:</div>
+        <table class="fk-spec-table" id="mSpecTable"></table>
+        <div style="display:grid; grid-template-columns:1fr 1fr; gap:8px; margin-top:4px;">
+          <button type="button" class="fk-btn-orange" onclick="openOrderFormFromDetail()" style="justify-content:center; padding:11px;">
+            <i class="fa-solid fa-bolt"></i> Buy Now (1-Day)
+          </button>
+          <a id="mDirectWaLink" href="https://wa.me/918681092228" target="_blank" rel="noopener" class="fk-btn-green" style="justify-content:center; padding:11px;">
+            <i class="fa-brands fa-whatsapp"></i> WhatsApp Order
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- WHATSAPP ORDER FORM MODAL -->
+  <div class="modal-bg" id="orderModal" onclick="closeModalBg('orderModal', event)">
+    <div class="fk-modal" onclick="event.stopPropagation()">
+      <div class="fk-modal-top">
+        <h3><i class="fa-brands fa-whatsapp"></i> Place Order — 1-Day Delivery</h3>
+        <button type="button" class="fk-close-x" onclick="closeModal('orderModal')">✕</button>
+      </div>
+      <div class="fk-modal-content">
+        <div class="order-prod-strip">
+          <img id="oImg" src="" alt="Product" />
+          <div style="flex:1;">
+            <div id="oName" style="font-size:14px; font-weight:900; color:var(--text);"></div>
+            <div id="oPrice" style="font-size:14px; font-weight:900; color:var(--price-green);"></div>
+          </div>
+        </div>
+        <div class="qty-bar">
+          <span style="font-size:12.5px; font-weight:800;">Quantity:</span>
+          <div style="display:flex; align-items:center; gap:10px;">
+            <button type="button" class="qty-btn" onclick="changeOrderQty(-1)">−</button>
+            <span id="oQty" style="font-size:15px; font-weight:900;">1</span>
+            <button type="button" class="qty-btn" onclick="changeOrderQty(1)">+</button>
+          </div>
+        </div>
+        <div class="fk-deliver-box">
+          <i class="fa-solid fa-truck-fast"></i>
+          <span id="oDeliveryDate">1-Day Delivery: Tomorrow</span>
+        </div>
+        <div class="form-field">
+          <label>Your Full Name *</label>
+          <input type="text" id="fName" placeholder="Enter full name" />
+        </div>
+        <div class="form-field">
+          <label>Mobile Number *</label>
+          <input type="tel" id="fPhone" placeholder="10-digit mobile number" />
+        </div>
+        <div class="form-field">
+          <label>Delivery Address in Kashipur *</label>
+          <input type="text" id="fAddress" placeholder="House / Gali / Mohalla, Kashipur" />
+        </div>
+        <div class="form-field">
+          <label>Payment Method</label>
+          <select id="fPay">
+            <option value="Cash on Delivery (COD)">Cash on Delivery (COD)</option>
+            <option value="UPI / Online Payment">UPI / Online Payment</option>
+            <option value="Store Pickup (New Sabji Mandi)">Store Pickup (New Sabji Mandi)</option>
+          </select>
+        </div>
+        <a id="submitWaOrderBtn" href="https://wa.me/918681092228" target="_blank" rel="noopener"
+           class="fk-btn-green" style="width:100%; justify-content:center; padding:12px; font-size:14px; margin-top:4px;">
+          <i class="fa-brands fa-whatsapp"></i> Send Order on WhatsApp (+91 86810 92228)
+        </a>
+        <p style="font-size:11px; color:var(--muted); text-align:center; font-weight:600;">
+          Fill name, phone & address — button opens WhatsApp with full order & 1-Day Delivery date.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <button type="button" class="fab-bag" id="fabBag" onclick="openOrderModal('vivo-v70')">
+    <i class="fa-solid fa-bolt"></i> Quick Order <span class="bag-count">1-Day</span>
+  </button>
+
+  <div class="toast" id="toast">Added!</div>
+
+  <!-- MOBILE BOTTOM DOCK -->
+  <nav class="mobile-bottom-bar">
+    <a href="tel:+918681092228" class="m-tab call"><i class="fa-solid fa-phone"></i><span>Call</span></a>
+    <a href="https://wa.me/918681092228?text=Hello%20New%20Manish%20Mobile,%20I%20want%20to%20order." target="_blank" rel="noopener" class="m-tab wa"><i class="fa-brands fa-whatsapp"></i><span>WhatsApp</span></a>
+    <button type="button" class="m-tab" onclick="scrollToProducts()"><i class="fa-solid fa-bag-shopping"></i><span>Mobiles</span></button>
+    <button type="button" class="m-tab" onclick="openOrderModal('vivo-v70')"><i class="fa-solid fa-bolt"></i><span>Order</span></button>
+  </nav>
+
+  <script>
+    const STORE_PHONE = "918681092228";
+
+    function safeGet(k) { try { return window.localStorage.getItem(k); } catch (e) { return null; } }
+    function safeSet(k, v) { try { window.localStorage.setItem(k, v); } catch (e) {} }
+
+    /* SHOP BANNER SVG FALLBACK */
+    function createShopSVG() {
+      const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360">
+        <defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#031338"/><stop offset="50%" stop-color="#072c7a"/><stop offset="100%" stop-color="#041947"/></linearGradient></defs>
+        <rect width="720" height="360" fill="#020817"/>
+        <rect x="40" y="10" width="640" height="340" rx="14" fill="url(#w)"/>
+        <text x="360" y="85" text-anchor="middle" fill="#ffffff" font-family="Arial,sans-serif" font-weight="900" font-size="86" letter-spacing="4">vivo</text>
+        <text x="360" y="205" text-anchor="middle" fill="#ffffff" font-family="Arial,sans-serif" font-weight="900" font-size="34" letter-spacing="1.5">SAMSUNG | Galaxy</text>
+        <line x1="95" y1="220" x2="625" y2="220" stroke="#ffffff" stroke-width="4"/>
+        <text x="360" y="250" text-anchor="middle" fill="#ffffff" font-family="Arial,sans-serif" font-weight="800" font-size="22" letter-spacing="2">MANISH MOBILE</text>
+        <rect x="145" y="274" width="430" height="76" rx="8" fill="#dceeff" stroke="#93c5fd" stroke-width="3"/>
+      </svg>`;
+      return 'data:image/svg+xml;utf8,' + encodeURIComponent(svg);
+    }
+
+    function handleShopImgError(img) {
+      if (!img.dataset.fb) { img.dataset.fb = "1"; img.src = createShopSVG(); }
+    }
+    function triggerPhotoUpload() { document.getElementById('photoInput')?.click(); }
+    function handlePhotoUpload(e) {
+      const f = e.target.files && e.target.files[0];
+      if (!f) return;
+      const r = new FileReader();
+      r.onload = function(ev) {
+        const url = ev.target.result;
+        safeSet('nmm_shop_img', url);
+        const img = document.getElementById('shopBannerImg');
+        if (img) { img.dataset.fb = "1"; img.src = url; }
+        showToast('Shop photo updated!');
+      };
+      r.readAsDataURL(f);
+    }
+
+    /* ==========================================
+       REAL PRODUCT IMAGE URLS + STUDIO FALLBACKS
+    ========================================== */
+    function makePhoneProductSVG(brand, model, col1, col2, scr1, scr2) {
+      const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 340">
+        <defs>
+          <linearGradient id="b1" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="${col1}"/><stop offset="100%" stop-color="${col2}"/></linearGradient>
+          <linearGradient id="sc" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="${scr1}"/><stop offset="100%" stop-color="${scr2}"/></linearGradient>
+        </defs>
+        <rect width="400" height="340" fill="#ffffff"/>
+        <g transform="translate(218,42) rotate(7)">
+          <rect width="112" height="225" rx="20" fill="url(#b1)" stroke="#e2e8f0" stroke-width="2"/>
+          <rect x="10" y="12" width="42" height="56" rx="10" fill="#0f172a" opacity="0.9"/>
+          <circle cx="22" cy="25" r="6.5" fill="#020617" stroke="#94a3b8" stroke-width="1.8"/>
+          <circle cx="39" cy="25" r="6.5" fill="#020617" stroke="#94a3b8" stroke-width="1.8"/>
+          <circle cx="22" cy="44" r="6.5" fill="#020617" stroke="#94a3b8" stroke-width="1.8"/>
+          <circle cx="39" cy="44" r="4.5" fill="#fef9c3"/>
+          <text x="56" y="208" text-anchor="middle" fill="rgba(255,255,255,0.72)" font-family="Arial" font-weight="800" font-size="10">${brand}</text>
+        </g>
+        <g transform="translate(68,32) rotate(-4)">
+          <rect width="132" height="258" rx="22" fill="#091326" stroke="url(#b1)" stroke-width="4"/>
+          <rect x="6" y="6" width="120" height="246" rx="17" fill="url(#sc)"/>
+          <rect x="43" y="13" width="46" height="10" rx="5" fill="#000000"/>
+          <circle cx="66" cy="76" r="32" fill="${col2}" opacity="0.32"/>
+          <text x="66" y="85" text-anchor="middle" fill="#ffffff" font-family="Arial,sans-serif" font-weight="900" font-size="20">${brand}</text>
+          <text x="66" y="110" text-anchor="middle" fill="#dbeafe" font-family="Arial,sans-serif" font-weight="700" font-size="10">${model}</text>
+          <rect x="20" y="132" width="92" height="58" rx="10" fill="rgba(255,255,255,0.14)" stroke="rgba(255,255,255,0.24)"/>
+          <text x="66" y="156" text-anchor="middle" fill="#ffd700" font-family="Arial" font-weight="900" font-size="11">★ 4.5 / 5</text>
+          <text x="66" y="174" text-anchor="middle" fill="#ffffff" font-family="Arial" font-weight="700" font-size="9">1-Day Delivery</text>
+          <rect x="20" y="208" width="92" height="24" rx="12" fill="#25D366"/>
+          <text x="66" y="224" text-anchor="middle" fill="#042412" font-family="Arial" font-weight="900" font-size="8.5">WHATSAPP ORDER</text>
+        </g>
+      </svg>`;
+      return 'data:image/svg+xml;utf8,' + encodeURIComponent(svg);
+    }
+
+    function makeAccProductSVG(title, sub, c1, c2) {
+      const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 320">
+        <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="${c1}"/><stop offset="100%" stop-color="${c2}"/></linearGradient></defs>
+        <rect width="400" height="320" fill="#ffffff"/>
+        <circle cx="200" cy="138" r="98" fill="url(#g)" opacity="0.15"/>
+        <rect x="92" y="56" width="216" height="155" rx="26" fill="url(#g)"/>
+        <text x="200" y="132" text-anchor="middle" fill="#ffffff" font-family="Arial,sans-serif" font-weight="900" font-size="22">${title}</text>
+        <text x="200" y="162" text-anchor="middle" fill="rgba(255,255,255,0.9)" font-family="Arial,sans-serif" font-weight="700" font-size="13">${sub}</text>
+        <text x="200" y="262" text-anchor="middle" fill="#2874f0" font-family="Arial,sans-serif" font-weight="900" font-size="14">New Manish Mobile • Original</text>
+      </svg>`;
+      return 'data:image/svg+xml;utf8,' + encodeURIComponent(svg);
+    }
+
+    /* ==========================================
+       PRODUCT DATABASE — LIVE MARKET MODELS (2025-2026) WITH REAL URLS
+    ========================================== */
+    const PRODUCTS = [
+      /* ---------- VIVO ---------- */
+      {
+        id: 'vivo-v70',
+        brand: 'Vivo',
+        category: 'vivo',
+        name: 'vivo V70 5G (Passion Red, 256 GB)',
+        price: 38999,
+        mrp: 44999,
+        rating: '4.6',
+        reviews: '1,840 Ratings',
+        imgReal: 'https://images.hindustantimes.com/tech/htmobile4/P39960/images/Design/163096-v5-vivo-v40-mobile-phone-large-2.jpg',
+        imgFallback: makePhoneProductSVG('vivo', 'V70 5G', '#991b1b', '#ef4444', '#1a0b0b', '#dc2626'),
+        bullets: ['8 GB RAM | 256 GB ROM', '6.78" Curved AMOLED 120Hz', '50MP ZEISS Night Telephoto | 50MP Front', '5500 mAh | 80W FlashCharge'],
+        desc: 'Latest Vivo V70 5G with 50MP ZEISS Night Telephoto camera, compact metal frame and 80W FlashCharge.',
+        specs: [
+          ['Display', '6.78" Curved AMOLED 120Hz'],
+          ['Processor', 'Snapdragon 7 Gen 4'],
+          ['Rear Camera', '50MP ZEISS OIS + 50MP Telephoto'],
+          ['Front Camera', '50MP Autofocus'],
+          ['Battery', '5500 mAh + 80W FlashCharge'],
+          ['RAM & Storage', '8 GB + 256 GB'],
+          ['Warranty', '1 Year Brand Warranty + EMI']
+        ]
+      },
+      {
+        id: 'vivo-t4-pro',
+        brand: 'Vivo',
+        category: 'vivo',
+        name: 'vivo T4 Pro 5G (Nitro Blue, 256 GB)',
+        price: 29999,
+        mrp: 34999,
+        rating: '4.5',
+        reviews: '2,100 Ratings',
+        imgReal: 'https://fdn2.gsmarena.com/vv/pics/vivo/vivo-t4-pro-5g-1.jpg',
+        imgFallback: makePhoneProductSVG('vivo', 'T4 Pro 5G', '#0f172a', '#0284c7', '#071324', '#0369a1'),
+        bullets: ['8 GB RAM | 256 GB ROM', '6.77" AMOLED 120Hz, 4500 nits', '50MP Periscope + 50MP Sony | 32MP Front', '6500 mAh | 90W Fast Charge'],
+        desc: 'Performance flagship killer with Snapdragon 7 Gen 4, 50MP periscope camera and 6500mAh battery.',
+        specs: [
+          ['Display', '6.77" AMOLED 120Hz'],
+          ['Processor', 'Snapdragon 7 Gen 4 5G'],
+          ['Rear Camera', '50MP OIS + 50MP Periscope + 8MP'],
+          ['Front Camera', '32MP'],
+          ['Battery', '6500 mAh + 90W Fast Charge'],
+          ['RAM & Storage', '8 GB + 256 GB']
+        ]
+      },
+      {
+        id: 'vivo-y31-pro',
+        brand: 'Vivo',
+        category: 'vivo',
+        name: 'vivo Y31 Pro 5G (Mocha Brown, 128 GB)',
+        price: 19999,
+        mrp: 23999,
+        rating: '4.4',
+        reviews: '950 Ratings',
+        imgReal: 'https://images.hindustantimes.com/tech/htmobile4/P39960/images/Design/163096-v5-vivo-v40-mobile-phone-large-2.jpg',
+        imgFallback: makePhoneProductSVG('vivo', 'Y31 Pro 5G', '#78350f', '#d97706', '#1c1208', '#b45309'),
+        bullets: ['8 GB RAM | 128 GB ROM', '6.72" FHD+ 120Hz Display', '50MP + 2MP Rear | 8MP Front', '6500 mAh | Dimensity 7300 | 44W'],
+        desc: 'Budget 5G powerhouse with 6500mAh battery, Dimensity 7300 processor and military-grade durability.',
+        specs: [
+          ['Display', '6.72" FHD+ 120Hz'],
+          ['Processor', 'MediaTek Dimensity 7300'],
+          ['Rear Camera', '50MP + 2MP'],
+          ['Front Camera', '8MP'],
+          ['Battery', '6500 mAh + 44W Charge'],
+          ['RAM & Storage', '8 GB + 128 GB']
+        ]
+      },
+
+      /* ---------- SAMSUNG ---------- */
+      {
+        id: 'samsung-s25-ultra',
+        brand: 'Samsung Galaxy',
+        category: 'samsung',
+        name: 'Samsung Galaxy S25 Ultra 5G (Titanium Silverblue, 256 GB)',
+        price: 112999,
+        mrp: 129999,
+        rating: '4.8',
+        reviews: '4,120 Ratings',
+        imgReal: 'https://images.hindustantimes.com/tech/static/revamp/images/png/samsung_ultra.png',
+        imgFallback: makePhoneProductSVG('SAMSUNG', 'Galaxy S25 Ultra', '#1e293b', '#64748b', '#0a1020', '#1e3a8a'),
+        bullets: ['12 GB RAM | 256 GB ROM', '6.9" Dynamic AMOLED 2X 120Hz', '200MP Quad Camera + S Pen | 12MP Front', '5000 mAh | Snapdragon 8 Elite | Galaxy AI'],
+        desc: 'The ultimate Galaxy S25 Ultra with 200MP camera, built-in S Pen, titanium body and Galaxy AI.',
+        specs: [
+          ['Display', '6.9" Dynamic AMOLED 2X 120Hz'],
+          ['Processor', 'Snapdragon 8 Elite for Galaxy'],
+          ['Rear Camera', '200MP + 50MP + 50MP + 10MP'],
+          ['Front Camera', '12MP'],
+          ['Battery', '5000 mAh + 45W + Wireless'],
+          ['RAM & Storage', '12 GB + 256 GB'],
+          ['Features', 'Built-in S Pen, IP68, Galaxy AI']
+        ]
+      },
+      {
+        id: 'samsung-s24-fe',
+        brand: 'Samsung Galaxy',
+        category: 'samsung',
+        name: 'Samsung Galaxy S24 FE 5G (Graphite, 256 GB)',
+        price: 52999,
+        mrp: 65999,
+        rating: '4.6',
+        reviews: '2,180 Ratings',
+        imgReal: 'https://shop.samsung.com/ie/images/products/29840/33968/2000x2000/SM-S721BZKGEUB.webp',
+        imgFallback: makePhoneProductSVG('SAMSUNG', 'Galaxy S24 FE', '#1e293b', '#2563eb', '#091326', '#1e40af'),
+        bullets: ['8 GB RAM | 256 GB ROM', '6.7" Dynamic AMOLED 2X 120Hz', '50MP Triple OIS | 10MP Front', '4900 mAh | Exynos 2400e | IP68'],
+        desc: 'Premium Galaxy AI experience with 50MP OIS triple camera, 6.7" AMOLED display and IP68 protection.',
+        specs: [
+          ['Display', '6.7" Dynamic AMOLED 2X 120Hz'],
+          ['Processor', 'Exynos 2400e'],
+          ['Rear Camera', '50MP OIS + 12MP + 8MP'],
+          ['Front Camera', '10MP'],
+          ['Battery', '4900 mAh + 25W'],
+          ['RAM & Storage', '8 GB + 256 GB']
+        ]
+      },
+      {
+        id: 'samsung-m35',
+        brand: 'Samsung Galaxy',
+        category: 'samsung',
+        name: 'Samsung Galaxy M35 5G (Thunder Grey, 128 GB)',
+        price: 19999,
+        mrp: 24999,
+        rating: '4.5',
+        reviews: '3,420 Ratings',
+        imgReal: 'https://fdn2.gsmarena.com/vv/pics/samsung/samsung-galaxy-m35-5g-1.jpg',
+        imgFallback: makePhoneProductSVG('SAMSUNG', 'Galaxy M35', '#172554', '#3b82f6', '#081326', '#1d4ed8'),
+        bullets: ['6 GB RAM | 128 GB ROM', '6.6" Super AMOLED 120Hz', '50MP OIS Triple Camera | 13MP Front', '6000 mAh | 25W Fast Charge'],
+        desc: 'Monster 6000mAh battery with Super AMOLED 120Hz screen and 50MP OIS camera.',
+        specs: [
+          ['Display', '6.6" Super AMOLED 120Hz'],
+          ['Processor', 'Exynos 1380 5G'],
+          ['Rear Camera', '50MP OIS + 8MP + 2MP'],
+          ['Front Camera', '13MP'],
+          ['Battery', '6000 mAh + 25W'],
+          ['RAM & Storage', '6 GB + 128 GB']
+        ]
+      },
+      {
+        id: 'samsung-a16',
+        brand: 'Samsung Galaxy',
+        category: 'samsung',
+        name: 'Samsung Galaxy A16 5G (Light Green, 128 GB)',
+        price: 15999,
+        mrp: 18999,
+        rating: '4.4',
+        reviews: '760 Ratings',
+        imgReal: 'https://fdn2.gsmarena.com/vv/pics/samsung/samsung-galaxy-a16-5g-1.jpg',
+        imgFallback: makePhoneProductSVG('SAMSUNG', 'Galaxy A16', '#0f172a', '#60a5fa', '#091326', '#2563eb'),
+        bullets: ['6 GB RAM | 128 GB ROM', '6.7" Super AMOLED 90Hz', '50MP Triple Camera | 13MP Front', '5000 mAh | 6 Yr OS Update'],
+        desc: 'Budget Galaxy 5G with 6 years of Android updates, Super AMOLED display and 50MP triple camera.',
+        specs: [
+          ['Display', '6.7" Super AMOLED 90Hz'],
+          ['Processor', 'Dimensity 6300 5G'],
+          ['Rear Camera', '50MP + 5MP + 2MP'],
+          ['Front Camera', '13MP'],
+          ['Battery', '5000 mAh + 25W'],
+          ['RAM & Storage', '6 GB + 128 GB']
+        ]
+      },
+
+      /* ---------- OPPO ---------- */
+      {
+        id: 'oppo-reno12',
+        brand: 'Oppo',
+        category: 'oppo',
+        name: 'Oppo Reno 12 5G (Astral Silver, 256 GB)',
+        price: 32999,
+        mrp: 37999,
+        rating: '4.5',
+        reviews: '1,020 Ratings',
+        imgReal: 'https://cdn.tgdd.vn/Products/Images/42/327192/oppo-reno12-5g-sliver-1.jpg',
+        imgFallback: makePhoneProductSVG('oppo', 'Reno 12 5G', '#064e3b', '#10b981', '#081a18', '#059669'),
+        bullets: ['8 GB RAM | 256 GB ROM', '6.7" Curved AMOLED 120Hz', '50MP Triple Camera | 32MP Front', '5000 mAh | 80W SuperVOOC'],
+        desc: 'Sleek curved AMOLED smartphone with AI Eraser 2.0, 50MP triple camera and 80W SuperVOOC.',
+        specs: [
+          ['Display', '6.7" Curved AMOLED 120Hz'],
+          ['Processor', 'Dimensity 7300 Energy'],
+          ['Rear Camera', '50MP + 8MP + 2MP'],
+          ['Front Camera', '32MP'],
+          ['Battery', '5000 mAh + 80W SuperVOOC'],
+          ['RAM & Storage', '8 GB + 256 GB']
+        ]
+      },
+      {
+        id: 'oppo-findx8',
+        brand: 'Oppo',
+        category: 'oppo',
+        name: 'Oppo Find X8 5G (Star Grey, 256 GB)',
+        price: 69999,
+        mrp: 79999,
+        rating: '4.7',
+        reviews: '940 Ratings',
+        imgReal: 'https://fdn2.gsmarena.com/vv/pics/oppo/oppo-find-x8-5g-1.jpg',
+        imgFallback: makePhoneProductSVG('oppo', 'Find X8 5G', '#022c22', '#34d399', '#071a16', '#065f46'),
+        bullets: ['12 GB RAM | 256 GB ROM', '6.59" AMOLED 120Hz', '50MP + 50MP + 50MP Hasselblad | 32MP Front', '5000 mAh | Dimensity 9400 | 80W'],
+        desc: 'Flagship Hasselblad triple camera phone with Dimensity 9400 and IP68/IP69 protection.',
+        specs: [
+          ['Display', '6.59" AMOLED 120Hz'],
+          ['Processor', 'MediaTek Dimensity 9400'],
+          ['Rear Camera', '50MP + 50MP + 50MP Hasselblad'],
+          ['Front Camera', '32MP'],
+          ['Battery', '5000 mAh + 80W + Wireless'],
+          ['RAM & Storage', '12 GB + 256 GB']
+        ]
+      },
+      {
+        id: 'oppo-a3-pro',
+        brand: 'Oppo',
+        category: 'oppo',
+        name: 'Oppo A3 Pro 5G (Starry Purple, 128 GB)',
+        price: 17999,
+        mrp: 21999,
+        rating: '4.4',
+        reviews: '1,150 Ratings',
+        imgReal: 'https://fdn2.gsmarena.com/vv/pics/oppo/oppo-a3-pro-5g-1.jpg',
+        imgFallback: makePhoneProductSVG('oppo', 'A3 Pro 5G', '#065f46', '#6ee7b7', '#081c16', '#10b981'),
+        bullets: ['8 GB RAM | 128 GB ROM', '6.67" 120Hz Display', '50MP AI Rear Camera | 8MP Front', '5100 mAh | 45W SuperVOOC'],
+        desc: 'Durable IP69 waterproof 5G phone with 50MP camera and fast 45W SuperVOOC charging.',
+        specs: [
+          ['Display', '6.67" HD+ 120Hz'],
+          ['Processor', 'Dimensity 6300 5G'],
+          ['Rear Camera', '50MP + 2MP'],
+          ['Front Camera', '8MP'],
+          ['Battery', '5100 mAh + 45W'],
+          ['RAM & Storage', '8 GB + 128 GB']
+        ]
+      },
+
+      /* ---------- REALME ---------- */
+      {
+        id: 'realme-p4s',
+        brand: 'Realme',
+        category: 'realme',
+        name: 'Realme P4s 5G (Titanium Gray, 128 GB)',
+        price: 32999,
+        mrp: 39999,
+        rating: '4.4',
+        reviews: '1,848 Ratings',
+        imgReal: 'https://images.hindustantimes.com/tech/htmobile4/realme_p4s_5g/images/-original-imahqh7headpucth-WHITE-1.webp',
+        imgFallback: makePhoneProductSVG('realme', 'P4s 5G', '#0f172a', '#f59e0b', '#171105', '#d97706'),
+        bullets: ['8 GB RAM | 128 GB ROM', '6.78" 1.5K AMOLED 120Hz', '50MP + 8MP | 16MP Front', '8000 mAh Battery | 80W Charge'],
+        desc: 'Massive 8000mAh battery monster with Dimensity 7400 Ultra and 1.5K AMOLED display.',
+        specs: [
+          ['Display', '6.78" 1.5K AMOLED 120Hz'],
+          ['Processor', 'Dimensity 7400 Ultra 5G'],
+          ['Rear Camera', '50MP + 8MP'],
+          ['Front Camera', '16MP'],
+          ['Battery', '8000 mAh + 80W'],
+          ['RAM & Storage', '8 GB + 128 GB']
+        ]
+      },
+      {
+        id: 'realme-16x',
+        brand: 'Realme',
+        category: 'realme',
+        name: 'Realme 16x 5G (Glory White, 128 GB)',
+        price: 25999,
+        mrp: 29999,
+        rating: '4.5',
+        reviews: '1,120 Ratings',
+        imgReal: 'https://images.hindustantimes.com/tech/htmobile4/realme_16x_5g/images/-original-imahq5tjzusqtzgb-BLACK-1.webp',
+        imgFallback: makePhoneProductSVG('realme', '16x 5G', '#1e293b', '#f59e0b', '#0f172a', '#fbbf24'),
+        bullets: ['8 GB RAM | 128 GB ROM', '6.72" 120Hz Display', '50MP AI Camera | 16MP Front', '5500 mAh | 45W Charge'],
+        desc: 'Newly launched Realme 16x 5G with Dimensity 6300, 120Hz display and fast charging.',
+        specs: [
+          ['Display', '6.72" 120Hz'],
+          ['Processor', 'Dimensity 6300 5G'],
+          ['Rear Camera', '50MP + 2MP'],
+          ['Front Camera', '16MP'],
+          ['Battery', '5500 mAh + 45W'],
+          ['RAM & Storage', '8 GB + 128 GB']
+        ]
+      },
+
+      /* ---------- REDMI / XIAOMI ---------- */
+      {
+        id: 'redmi-note17',
+        brand: 'Redmi',
+        category: 'redmi',
+        name: 'Redmi Note 17 5G (Arctic Blue, 256 GB)',
+        price: 27999,
+        mrp: 31999,
+        rating: '4.5',
+        reviews: '2,430 Ratings',
+        imgReal: 'https://images.hindustantimes.com/tech/htmobile4/redmi_note_17_5g/images/note-17-note-17-redmi-original-imahq8vny79erbjh-BLUE-2.webp',
+        imgFallback: makePhoneProductSVG('Redmi', 'Note 17 5G', '#0c4a6e', '#38bdf8', '#082f49', '#0284c7'),
+        bullets: ['8 GB RAM | 256 GB ROM', '6.99" FHD+ AMOLED 120Hz', '50MP AI Camera | 16MP Front', '6000 mAh | HyperOS 3'],
+        desc: 'Latest Redmi Note 17 5G with huge 6.99" AMOLED display, HyperOS 3 and 6000mAh battery.',
+        specs: [
+          ['Display', '6.99" FHD+ AMOLED 120Hz'],
+          ['Processor', 'Snapdragon 6 Gen 3'],
+          ['Rear Camera', '50MP + 8MP'],
+          ['Front Camera', '16MP'],
+          ['Battery', '6000 mAh + 45W'],
+          ['RAM & Storage', '8 GB + 256 GB']
+        ]
+      },
+      {
+        id: 'redmi-a7-pro',
+        brand: 'Redmi',
+        category: 'redmi',
+        name: 'Redmi A7 Pro 5G (Mist Blue, 128 GB)',
+        price: 12499,
+        mrp: 14999,
+        rating: '4.3',
+        reviews: '1,950 Ratings',
+        imgReal: 'https://images.hindustantimes.com/tech/htmobile4/redmi_a7_pro_5g/images/61lFxVZGKRL.-SL1500-BLACK-1.webp',
+        imgFallback: makePhoneProductSVG('Redmi', 'A7 Pro 5G', '#1e3a8a', '#60a5fa', '#0f172a', '#2563eb'),
+        bullets: ['4 GB RAM | 128 GB ROM', '6.9" 120Hz Display', '32MP AI Dual Camera | 8MP Front', '6300 mAh Battery | 33W Charge'],
+        desc: 'Segment-leading budget 5G phone with 6.9" 120Hz display and massive 6300mAh battery.',
+        specs: [
+          ['Display', '6.9" 120Hz'],
+          ['Processor', 'Octa-Core 5G'],
+          ['Rear Camera', '32MP AI Dual'],
+          ['Front Camera', '8MP'],
+          ['Battery', '6300 mAh + 33W'],
+          ['RAM & Storage', '4 GB + 128 GB']
+        ]
+      },
+
+      /* ---------- MOTOROLA ---------- */
+      {
+        id: 'moto-edge60',
+        brand: 'Motorola',
+        category: 'motorola',
+        name: 'Motorola Edge 60 Fusion 5G (Slipstream, 256 GB)',
+        price: 24999,
+        mrp: 29999,
+        rating: '4.5',
+        reviews: '1,320 Ratings',
+        imgReal: 'https://fdn2.gsmarena.com/vv/pics/motorola/motorola-edge-60-fusion-1.jpg',
+        imgFallback: makePhoneProductSVG('MOTO', 'Edge 60 Fusion', '#0f172a', '#38bdf8', '#0c4a6e', '#0ea5e9'),
+        bullets: ['8 GB RAM | 256 GB ROM', '6.67" Quad-Curved AMOLED 120Hz', '50MP Sony LYTIA OIS | 32MP Front', '5500 mAh | 68W TurboPower'],
+        desc: 'Premium quad-curved display phone with Sony LYTIA camera, Pantone colors and IP68/IP69.',
+        specs: [
+          ['Display', '6.67" Quad-Curved AMOLED 120Hz'],
+          ['Processor', 'Dimensity 7300'],
+          ['Rear Camera', '50MP Sony LYTIA OIS + 13MP'],
+          ['Front Camera', '32MP'],
+          ['Battery', '5500 mAh + 68W'],
+          ['RAM & Storage', '8 GB + 256 GB']
+        ]
+      },
+      {
+        id: 'moto-g57-power',
+        brand: 'Motorola',
+        category: 'motorola',
+        name: 'Motorola G57 Power 5G (Regatta, 128 GB)',
+        price: 16999,
+        mrp: 19999,
+        rating: '4.4',
+        reviews: '980 Ratings',
+        imgReal: 'https://fdn2.gsmarena.com/vv/pics/motorola/motorola-moto-g85-5g-1.jpg',
+        imgFallback: makePhoneProductSVG('MOTO', 'G57 Power 5G', '#1e3a8a', '#3b82f6', '#0f172a', '#1d4ed8'),
+        bullets: ['8 GB RAM | 128 GB ROM', '6.72" FHD+ 120Hz Display', '50MP Sony LYTIA 600 + 8MP | 8MP Front', '7000 mAh Battery | 33W TurboPower'],
+        desc: 'Ultra-long 7000mAh battery phone with Snapdragon 6s Gen 4 and Sony LYTIA camera.',
+        specs: [
+          ['Display', '6.72" FHD+ 120Hz'],
+          ['Processor', 'Snapdragon 6s Gen 4'],
+          ['Rear Camera', '50MP Sony LYTIA 600 + 8MP'],
+          ['Front Camera', '8MP'],
+          ['Battery', '7000 mAh + 33W'],
+          ['RAM & Storage', '8 GB + 128 GB']
+        ]
+      },
+
+      /* ---------- ACCESSORIES ---------- */
+      {
+        id: 'acc-boat-pb',
+        brand: 'boAt',
+        category: 'accessories',
+        name: 'boAt EnergyShroom PB400 20000mAh Power Bank (22.5W)',
+        price: 1999,
+        mrp: 2999,
+        rating: '4.5',
+        reviews: '1,430 Ratings',
+        imgReal: 'https://cdn.shopify.com/s/files/1/0057/8938/4802/files/EnergyShroom_PB400.jpg',
+        imgFallback: makeAccProductSVG('boAt 20000mAh Power Bank', '22.5W Fast • Smart IC Protection', '#0f172a', '#0284c7'),
+        bullets: ['20000 mAh Li-Polymer Battery', '22.5W Two-Way Fast Charging', 'Type-C + Dual USB-A Ports', '12-Layer Smart IC Protection'],
+        desc: 'boAt EnergyShroom PB400 20000mAh power bank with 22.5W fast charging and smart IC protection.',
+        specs: [
+          ['Capacity', '20000 mAh'],
+          ['Output', '22.5W Max'],
+          ['Ports', 'Type-C + 2× USB-A'],
+          ['Warranty', '1 Year Brand Warranty']
+        ]
+      },
+      {
+        id: 'acc-boat-airdopes',
+        brand: 'boAt',
+        category: 'accessories',
+        name: 'boAt Airdopes 161 TWS Earbuds (50H Playback, IPX4)',
+        price: 1199,
+        mrp: 2499,
+        rating: '4.4',
+        reviews: '4,820 Ratings',
+        imgReal: 'https://cdn.shopify.com/s/files/1/0057/8938/4802/files/Airdopes_161.jpg',
+        imgFallback: makeAccProductSVG('boAt Airdopes 161', '50H Playback • ENx Tech', '#0f172a', '#ef4444'),
+        bullets: ['Up to 50 Hours Playback', 'ASAP Charge & IWP Technology', 'IPX4 Water & Sweat Resistance', 'Type-C Interface'],
+        desc: 'boAt Airdopes 161 wireless earbuds with massive 50H playback, ASAP charge and IPX4 resistance.',
+        specs: [
+          ['Playback', 'Up to 50 Hours'],
+          ['Charging', 'Type-C ASAP Charge'],
+          ['Water Resistance', 'IPX4'],
+          ['Warranty', '1 Year']
+        ]
+      },
+      {
+        id: 'acc-noise-watch',
+        brand: 'Noise',
+        category: 'accessories',
+        name: 'Noise ColorFit Pro 4 Max Smartwatch (1.96" AMOLED, BT Calling)',
+        price: 3499,
+        mrp: 5999,
+        rating: '4.4',
+        reviews: '2,310 Ratings',
+        imgReal: 'https://cdn.shopify.com/s/files/1/0057/8938/4802/files/ColorFit_Pro_4_Max.jpg',
+        imgFallback: makeAccProductSVG('Noise ColorFit Pro 4 Max', '1.96" AMOLED • BT Calling', '#1e1b4b', '#6366f1'),
+        bullets: ['1.96" AMOLED Display', 'Bluetooth Calling with AI Voice', 'SpO2 & Heart Rate Monitor', 'IP68 Water Resistant'],
+        desc: 'Noise ColorFit Pro 4 Max smartwatch with Bluetooth calling, 1.96" AMOLED and AI voice assistant.',
+        specs: [
+          ['Display', '1.96" AMOLED'],
+          ['Calling', 'Bluetooth Calling'],
+          ['Battery', 'Up to 7 Days'],
+          ['Water Resistance', 'IP68']
+        ]
+      },
+      {
+        id: 'acc-ptron-earbuds',
+        brand: 'pTron',
+        category: 'accessories',
+        name: 'pTron PlayBuds 2 TWS Earbuds (45H Playtime, AI-ENC)',
+        price: 999,
+        mrp: 1999,
+        rating: '4.3',
+        reviews: '3,150 Ratings',
+        imgReal: 'https://ptron.in/cdn/shop/files/PlayBuds-2.jpg',
+        imgFallback: makeAccProductSVG('pTron PlayBuds 2', '45H Playtime • AI-ENC Calls', '#4c1d95', '#a855f7'),
+        bullets: ['45 Hours Total Playtime', 'TruTalk AI-ENC HD Calls', '40ms Game/Music Modes', 'Bluetooth 5.3 & Type-C'],
+        desc: 'pTron PlayBuds 2 gaming TWS earbuds with AI-ENC calls, 45H playtime and low latency.',
+        specs: [
+          ['Playtime', '45 Hours'],
+          ['Bluetooth', 'v5.3'],
+          ['Latency', '40ms Game Mode'],
+          ['Warranty', '1 Year']
+        ]
+      },
+      {
+        id: 'acc-charger-65w',
+        brand: 'Accessories',
+        category: 'accessories',
+        name: '65W SuperVOOC / Type-C Fast Charger + 6A Cable',
+        price: 1399,
+        mrp: 1999,
+        rating: '4.6',
+        reviews: '620 Ratings',
+        imgReal: 'https://images.unsplash.com/photo-1583863788434-e58a36330cf0?auto=format&fit=crop&w=500&q=80',
+        imgFallback: makeAccProductSVG('65W Fast Charger', 'Type-C Cable Included', '#1e1b4b', '#7c3aed'),
+        bullets: ['65W Max Fast Output', '6A Type-C Cable Included', 'Vivo / Oppo / Samsung / Realme', 'BIS Certified'],
+        desc: 'Heavy-duty 65W fast charger with Type-C cable for all Type-C smartphones.',
+        specs: [
+          ['Max Output', '65W'],
+          ['Port', 'USB Type-C'],
+          ['Cable', '6A Type-C'],
+          ['Warranty', '6 Months']
+        ]
+      },
+      {
+        id: 'acc-glass-combo',
+        brand: 'Accessories',
+        category: 'accessories',
+        name: '9H Tempered Glass + Shockproof Back Cover Combo',
+        price: 349,
+        mrp: 699,
+        rating: '4.4',
+        reviews: '1,280 Ratings',
+        imgReal: 'https://images.unsplash.com/photo-1601593346740-925612772716?auto=format&fit=crop&w=500&q=80',
+        imgFallback: makeAccProductSVG('Glass + Back Cover', '9H Tempered Glass Combo', '#164e63', '#06b6d4'),
+        bullets: ['9H Edge-to-Edge Glass', 'Shockproof TPU Cover', 'All Vivo/Samsung/Oppo Models', 'Free Installation'],
+        desc: 'Complete protection combo for your new smartphone with free installation at store.',
+        specs: [
+          ['Glass', '9H Tempered Glass'],
+          ['Cover', 'Soft TPU Shockproof'],
+          ['Installation', 'Free at Store']
+        ]
+      },
+
+      /* ---------- SERVICES ---------- */
+      {
+        id: 'srv-screen',
+        brand: 'Repair Service',
+        category: 'services',
+        name: 'Mobile Screen / Display Replacement (All Brands)',
+        price: 1200,
+        mrp: 0,
+        rating: '4.6',
+        reviews: '340 Jobs Done',
+        imgReal: 'https://images.unsplash.com/photo-1595941069915-4ebc5197c14a?auto=format&fit=crop&w=500&q=80',
+        imgFallback: makeAccProductSVG('Screen Repair', 'Same-Day • 6-Month Warranty', '#7c2d12', '#f59e0b'),
+        bullets: ['Vivo, Samsung, Oppo, Realme', 'Original / OEM Quality', 'Same-Day 1–2 Hour Service', '6-Month Warranty'],
+        desc: 'Broken display replacement for all brands with OEM quality and warranty.',
+        specs: [
+          ['Brands', 'All Android & iPhone'],
+          ['Turnaround', '1–2 Hours'],
+          ['Warranty', '6 Months']
+        ]
+      },
+      {
+        id: 'srv-battery',
+        brand: 'Repair Service',
+        category: 'services',
+        name: 'Battery Replacement & Software Flashing/FRP',
+        price: 899,
+        mrp: 0,
+        rating: '4.5',
+        reviews: '420 Jobs Done',
+        imgReal: 'https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=500&q=80',
+        imgFallback: makeAccProductSVG('Battery & Software', '30-Min • Flashing/FRP', '#134e4a', '#14b8a6'),
+        bullets: ['Genuine Capacity Battery', 'Dead Boot / Flashing', 'FRP Lock Removal', '6-Month Warranty'],
+        desc: 'Quick battery replacement and software repair for all Android phones.',
+        specs: [
+          ['Battery Service', '30–45 Mins'],
+          ['Software', 'Flashing, FRP, OS Update'],
+          ['Warranty', '6 Months']
+        ]
+      }
+    ];
+
+    function getTomorrowIST() {
+      const now = new Date();
+      const ist = new Date(now.toLocaleString('en-US', { timeZone: 'Asia/Kolkata' }));
+      ist.setDate(ist.getDate() + 1);
+      const days = ['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+      const months = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+      return `${days[ist.getDay()]}, ${ist.getDate()} ${months[ist.getMonth()]}`;
+    }
+
+    /* RENDER PRODUCTS */
+    let currentCategory = 'all';
+    let currentSearch = '';
+
+    function renderProducts() {
+      const grid = document.getElementById('productGrid');
+      if (!grid) return;
+      grid.innerHTML = '';
+
+      const filtered = PRODUCTS.filter(p => {
+        const matchCat = currentCategory === 'all' || p.category === currentCategory;
+        const q = currentSearch.trim().toLowerCase();
+        const matchSearch = !q || p.name.toLowerCase().includes(q) || p.brand.toLowerCase().includes(q) || p.bullets.join(' ').toLowerCase().includes(q);
+        return matchCat && matchSearch;
+      });
+
+      const countEl = document.getElementById('productCountLabel');
+      if (countEl) countEl.textContent = `${filtered.length} Products`;
+
+      filtered.forEach(p => {
+        const discPct = p.mrp && p.mrp > p.price ? Math.round(((p.mrp - p.price) / p.mrp) * 100) : 0;
+        const priceText = p.category === 'services' ? `From ₹${p.price.toLocaleString('en-IN')}` : `₹${p.price.toLocaleString('en-IN')}`;
+        const mrpText = p.mrp ? `₹${p.mrp.toLocaleString('en-IN')}` : '';
+        const discText = discPct > 0 ? `${discPct}% off` : '';
+
+        const card = document.createElement('div');
+        card.className = 'fk-card';
+        card.innerHTML = `
+          <div class="fk-img-box">
+            <span class="fk-assured">1-DAY DELIVERY</span>
+            <button type="button" class="fk-wish" onclick="toggleWish(this, event)"><i class="fa-regular fa-heart"></i></button>
+            <img src="${p.imgReal}" alt="${p.name}" loading="lazy"
+                 onerror="this.onerror=null; this.src='${p.imgFallback}'" />
+          </div>
+          <div class="fk-card-body">
+            <div class="fk-brand-line">${p.brand}</div>
+            <div class="fk-title">${p.name}</div>
+            <div class="fk-rating-row">
+              <span class="fk-star-pill">${p.rating} <i class="fa-solid fa-star" style="font-size:8px;"></i></span>
+              <span class="fk-review-count">(${p.reviews})</span>
+            </div>
+            <div class="fk-spec-bullets">
+              ${p.bullets.slice(0, 3).map(b => `<span>${b}</span>`).join('')}
+            </div>
+            <div class="fk-price-block">
+              <span class="fk-price">${priceText}</span>
+              ${mrpText ? `<span class="fk-mrp">${mrpText}</span>` : ''}
+              ${discText ? `<span class="fk-discount">${discText}</span>` : ''}
+            </div>
+            <div class="fk-offer-text"><i class="fa-solid fa-truck-fast"></i> Free 1-Day Delivery</div>
+            <div class="fk-card-btn-row">
+              <button type="button" class="fk-btn-details" onclick="openProductDetail('${p.id}')"><i class="fa-solid fa-eye"></i> Details</button>
+              <button type="button" class="fk-btn-wa" onclick="openOrderModal('${p.id}')"><i class="fa-brands fa-whatsapp"></i> Order</button>
+            </div>
+          </div>
+        `;
+        grid.appendChild(card);
+      });
+    }
+
+    function toggleWish(btn, ev) {
+      ev.stopPropagation();
+      const icon = btn.querySelector('i');
+      if (icon.classList.contains('fa-regular')) {
+        icon.classList.remove('fa-regular'); icon.classList.add('fa-solid');
+        btn.style.color = '#e53935'; showToast('Added to Wishlist');
+      } else {
+        icon.classList.remove('fa-solid'); icon.classList.add('fa-regular');
+        btn.style.color = '#94a3b8';
+      }
+    }
+
+    function setCategory(cat, btn) {
+      currentCategory = cat;
+      document.querySelectorAll('.fk-chip').forEach(b => b.classList.remove('active'));
+      document.querySelectorAll('.cat-circle-item').forEach(b => b.classList.remove('active'));
+      if (btn) {
+        btn.classList.add('active');
+        const idx = Array.from(document.querySelectorAll('.fk-chip')).indexOf(btn);
+        document.querySelectorAll('.cat-circle-item')[idx]?.classList.add('active');
+      }
+      renderProducts();
+    }
+
+    function handleSearch(val) { currentSearch = val || ''; renderProducts(); }
+    function scrollToProducts() { document.getElementById('products-section')?.scrollIntoView({ behavior: 'smooth' }); }
+
+    /* DETAIL MODAL */
+    let detailProduct = null;
+    function openProductDetail(id) {
+      const p = PRODUCTS.find(x => x.id === id);
+      if (!p) return;
+      detailProduct = p;
+      document.getElementById('mHeaderBrand').textContent = `${p.brand} — Full Details`;
+      const imgEl = document.getElementById('mImg');
+      imgEl.src = p.imgReal;
+      imgEl.onerror = function() { this.onerror = null; this.src = p.imgFallback; };
+      document.getElementById('mBrand').textContent = p.brand;
+      document.getElementById('mName').textContent = p.name;
+      const priceTxt = p.category === 'services' ? `From ₹${p.price.toLocaleString('en-IN')}` : `₹${p.price.toLocaleString('en-IN')}`;
+      document.getElementById('mPrice').textContent = priceTxt;
+      const mrpEl = document.getElementById('mMrp'), discEl = document.getElementById('mDisc');
+      if (p.mrp && p.mrp > p.price) {
+        const pct = Math.round(((p.mrp - p.price) / p.mrp) * 100);
+        mrpEl.textContent = `MRP ₹${p.mrp.toLocaleString('en-IN')}`; mrpEl.style.display = 'inline';
+        discEl.textContent = `${pct}% Off`; discEl.style.display = 'inline';
+      } else { mrpEl.style.display = 'none'; discEl.style.display = 'none'; }
+      document.getElementById('mDeliveryText').textContent = `1-Day Delivery: Order today, get by ${getTomorrowIST()} in Kashipur`;
+      document.getElementById('mDesc').textContent = p.desc;
+      document.getElementById('mSpecTable').innerHTML = p.specs.map(([k, v]) => `<tr><td>${k}</td><td>${v}</td></tr>`).join('');
+      const waMsg = encodeURIComponent(`Hello New Manish Mobile (Kashipur),\nI want to order *${p.name}* (${priceTxt}).\n1-Day Delivery by ${getTomorrowIST()}.\nPlease confirm.`);
+      document.getElementById('mDirectWaLink').href = `https://wa.me/${STORE_PHONE}?text=${waMsg}`;
+      document.getElementById('detailModal').classList.add('open');
+    }
+
+    function openOrderFormFromDetail() {
+      if (!detailProduct) return;
+      const id = detailProduct.id;
+      closeModal('detailModal');
+      openOrderModal(id);
+    }
+
+    /* ORDER MODAL */
+    let activeOrderProduct = null, activeOrderQty = 1;
+    function openOrderModal(prodId) {
+      const p = PRODUCTS.find(x => x.id === prodId) || PRODUCTS[0];
+      activeOrderProduct = p; activeOrderQty = 1;
+      const imgEl = document.getElementById('oImg');
+      imgEl.src = p.imgReal;
+      imgEl.onerror = function() { this.onerror = null; this.src = p.imgFallback; };
+      document.getElementById('oName').textContent = p.name;
+      document.getElementById('oQty').textContent = "1";
+      document.getElementById('oDeliveryDate').textContent = `1-Day Delivery: Tomorrow (${getTomorrowIST()}) in Kashipur`;
+      updateOrderFormLink();
+      document.getElementById('orderModal').classList.add('open');
+    }
+
+    function changeOrderQty(delta) {
+      activeOrderQty = Math.max(1, Math.min(10, activeOrderQty + delta));
+      document.getElementById('oQty').textContent = String(activeOrderQty);
+      updateOrderFormLink();
+    }
+
+    function updateOrderFormLink() {
+      if (!activeOrderProduct) return;
+      const p = activeOrderProduct;
+      const total = p.price * activeOrderQty;
+      const priceDisplay = p.category === 'services' ? `From ₹${total.toLocaleString('en-IN')}` : `₹${total.toLocaleString('en-IN')} (${activeOrderQty} × ₹${p.price.toLocaleString('en-IN')})`;
+      document.getElementById('oPrice').textContent = priceDisplay;
+      const name = (document.getElementById('fName')?.value || '').trim() || '[Customer Name]';
+      const phone = (document.getElementById('fPhone')?.value || '').trim() || '[Mobile Number]';
+      const addr = (document.getElementById('fAddress')?.value || '').trim() || '[Address in Kashipur]';
+      const pay = document.getElementById('fPay')?.value || 'Cash on Delivery (COD)';
+      const msg = `🛒 *NEW ONLINE ORDER — NEW MANISH MOBILE (KASHIPUR)*\n\n📱 *Product:* ${p.name}\n🔢 *Quantity:* ${activeOrderQty}\n💰 *Total Price:* ${priceDisplay}\n\n👤 *Customer Name:* ${name}\n📞 *Mobile Number:* ${phone}\n📍 *Delivery Address:* ${addr}, Kashipur\n💳 *Payment Mode:* ${pay}\n\n🚚 *Delivery:* 1-Day Express Home Delivery\n📅 *Expected Delivery:* Tomorrow (${getTomorrowIST()})\n\nPlease confirm my order.`;
+      document.getElementById('submitWaOrderBtn').href = `https://wa.me/${STORE_PHONE}?text=${encodeURIComponent(msg)}`;
+    }
+
+    ['fName', 'fPhone', 'fAddress', 'fPay'].forEach(id => {
+      document.addEventListener('input', e => { if (e.target && e.target.id === id) updateOrderFormLink(); });
+      document.addEventListener('change', e => { if (e.target && e.target.id === id) updateOrderFormLink(); });
+    });
+
+    function closeModal(id) { document.getElementById(id)?.classList.remove('open'); }
+    function closeModalBg(id, e) { if (e && e.target !== e.currentTarget) return; closeModal(id); }
+
+    /* 3D PHONE */
+    const BRANDS_3D = [
+      { brand: 'vivo', title: 'New Manish Mobile', sub: 'V70 5G & ZEISS Cam', c1: '#003d99', c2: '#00b4ff', ring: '#00d2ff' },
+      { brand: 'SAMSUNG', title: 'Galaxy AI Showcase', sub: 'S25 Ultra & M35', c1: '#070e20', c2: '#1d4299', ring: '#60a5fa' },
+      { brand: 'oppo', title: 'Oppo Reno & Find', sub: 'Reno 12 / Find X8', c1: '#064e3b', c2: '#10b981', ring: '#34d399' },
+      { brand: 'realme', title: 'Realme Power', sub: 'P4s 8000mAh', c1: '#78350f', c2: '#f59e0b', ring: '#fbbf24' }
+    ];
+
+    let rotY = 24, rotX = 6, spinVel = 0, autoSpin = true, dragging3D = false, lastX = 0, lastY = 0;
+
+    function updatePhone3DTransform() {
+      const el = document.getElementById('phone3d');
+      if (el) el.style.transform = `rotateX(${rotX}deg) rotateY(${rotY}deg)`;
+    }
+
+    function set3DBrand(idx, btn) {
+      const cfg = BRANDS_3D[idx] || BRANDS_3D[0];
+      document.querySelectorAll('.brand-tab').forEach(b => b.classList.remove('active'));
+      if (btn) btn.classList.add('active');
+      document.getElementById('p3dBrand').textContent = cfg.brand;
+      document.getElementById('p3dTitle').textContent = cfg.title;
+      document.getElementById('p3dSub').textContent = cfg.sub;
+      document.getElementById('phoneFront').style.background = `linear-gradient(155deg, ${cfg.c1}, ${cfg.c2})`;
+      document.getElementById('floorRing').style.borderColor = cfg.ring;
+      rotY += 60; updatePhone3DTransform();
+    }
+
+    function switchToBrandCategory(cat, idx, btn) {
+      set3DBrand(idx, btn);
+      currentCategory = cat;
+      renderProducts();
+    }
+
+    function toggleAutoSpin() { autoSpin = !autoSpin; document.getElementById('autoSpinLabel').textContent = autoSpin ? 'Auto: ON' : 'Auto: OFF'; }
+    function flip3DPhone() { rotY += 180; updatePhone3DTransform(); }
+
+    (function init3DDrag() {
+      const vp = document.getElementById('stageViewport');
+      if (!vp) return;
+      vp.addEventListener('pointerdown', e => { dragging3D = true; lastX = e.clientX; lastY = e.clientY; spinVel = 0; });
+      window.addEventListener('pointermove', e => {
+        if (!dragging3D) return;
+        const dx = e.clientX - lastX, dy = e.clientY - lastY;
+        rotY += dx * 0.65; spinVel = dx * 0.22;
+        rotX = Math.max(-26, Math.min(26, rotX - dy * 0.35));
+        lastX = e.clientX; lastY = e.clientY; updatePhone3DTransform();
+      });
+      window.addEventListener('pointerup', () => { dragging3D = false; });
+      function loop() {
+        if (!dragging3D) { if (autoSpin) rotY += 0.45; rotY += spinVel; spinVel *= 0.92; updatePhone3DTransform(); }
+        requestAnimationFrame(loop);
+      }
+      loop();
+    })();
+
+    /* THEME, CLOCK, LANG, TOAST */
+    const THEMES = ['flipkart', 'dark', 'multi'];
+    const THEME_NAMES = { flipkart: 'Light', dark: 'Dark', multi: 'Colour' };
+    let themeIdx = 0;
+
+    function applyTheme(theme) {
+      document.documentElement.setAttribute('data-theme', theme);
+      safeSet('nmm_theme', theme);
+      themeIdx = Math.max(0, THEMES.indexOf(theme));
+      document.getElementById('themeName').textContent = THEME_NAMES[theme] || 'Light';
+    }
+    function cycleTheme() {
+      themeIdx = (themeIdx + 1) % THEMES.length;
+      applyTheme(THEMES[themeIdx]);
+      showToast(`Theme: ${THEME_NAMES[THEMES[themeIdx]]}`);
+    }
+
+    let currentLang = safeGet('nmm_lang') || 'en';
+    function toggleLanguage() {
+      currentLang = currentLang === 'hi' ? 'en' : 'hi';
+      safeSet('nmm_lang', currentLang);
+      document.getElementById('langBtn').textContent = currentLang === 'hi' ? 'English' : 'हिंदी';
+      document.getElementById('heroTitle').textContent = currentLang === 'hi' ? 'सबसे बड़ी मोबाइल और एक्सेसरीज डील्स!' : 'Biggest Mobile & Accessories Deals!';
+      document.getElementById('heroDesc').textContent = currentLang === 'hi'
+        ? 'Vivo, Samsung, Oppo, Realme, Redmi, Motorola के नए 5G फोन और boAt/Noise एक्सेसरीज 1-डे होम डिलीवरी के साथ।'
+        : 'Latest 5G smartphones from Vivo, Samsung, Oppo, Realme, Redmi, Motorola + original boAt & Noise accessories with 1-Day Home Delivery.';
+      updateLiveStatus();
+    }
+
+    function updateLiveStatus() {
+      try {
+        const now = new Date();
+        const ist = new Date(now.toLocaleString('en-US', { timeZone: 'Asia/Kolkata' }));
+        const day = ist.getDay(), hr = ist.getHours();
+        const el = document.getElementById('liveStatusTag');
+        if (!el) return;
+        const isWed = day === 3, isOpen = hr >= 9 && hr < 22;
+        if (isWed) { el.textContent = 'Closed Today (Wed)'; el.className = 'open-tag closed'; }
+        else if (isOpen) { el.textContent = 'Open Now (Till 10 PM)'; el.className = 'open-tag'; }
+        else { el.textContent = 'Closed (Opens 9 AM)'; el.className = 'open-tag closed'; }
+      } catch (e) {}
+    }
+
+    let toastTimer = null;
+    function showToast(msg) {
+      const t = document.getElementById('toast');
+      if (!t) return;
+      t.textContent = msg; t.classList.add('show');
+      clearTimeout(toastTimer); toastTimer = setTimeout(() => t.classList.remove('show'), 1800);
+    }
+
+    /* BOOTSTRAP */
+    (function boot() {
+      const savedShop = safeGet('nmm_shop_img');
+      if (savedShop) {
+        const img = document.getElementById('shopBannerImg');
+        if (img) { img.dataset.fb = "1"; img.src = savedShop; }
+      }
+      applyTheme(safeGet('nmm_theme') || 'flipkart');
+      if (currentLang === 'hi') toggleLanguage();
+      renderProducts();
+      updateLiveStatus();
+      setInterval(updateLiveStatus, 30000);
+      document.getElementById('fabBag')?.classList.add('show');
+    })();
+  </script>
+</body>
+</html>
